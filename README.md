@@ -4,12 +4,14 @@ Flash Chat is a real-time messaging application built with **Flutter** and **Fir
 
 This project was developed as part of a guided Flutter bootcamp and served as a hands-on exercise to understand authentication, real-time databases, and reactive UI patterns in Flutter. I implemented the full application and integrated Firebase.
 
-## Pictures
+## Screenshots
 
-![Welcome Screen](screenshots/welcome_screen.jpeg)
-![Login Screen](screenshots/login_screen.jpeg)
-![Register Screen](screenshots/register_screen.jpeg)
-![Chat Screen](screenshots/chat_screen.jpeg)
+<p float="left">
+  <img src="screenshots/welcome_screen.jpeg" width="180"  alt="Welcome screen"/>
+  <img src="screenshots/login_screen.jpeg" width="180" alt = "Login Screen"/>
+  <img src="screenshots/register_screen.jpeg" width="180" alt = "Register Screen"/>
+  <img src="screenshots/chat_screen.jpeg" width="180" alt = "Chat Screen"/>  
+</p>
 
 
 ## What the app does
